@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "vCN6FOq7Leg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mehed\\Downloads\\Ecommerce_Project\\Ecommerce_Project.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mehed\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.4\\microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "C:\\Users\\mehed\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

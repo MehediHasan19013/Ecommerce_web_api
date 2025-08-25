@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Ecommerce_Project.props" />
-</Project>
